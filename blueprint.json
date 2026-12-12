@@ -1,0 +1,26 @@
+{
+  "name": "self-hosted-paas",
+  "version": "1.0.0",
+  "kind": "project",
+  "entry": "README.md",
+  "description": "Self-hosted PaaS like Coolify or Dokploy: connect your servers by SSH, deploy from Git with automatic builds, zero-downtime deploys with health checks and rollback, domains with automatic HTTPS, one-click databases with S3 backups, secrets, logs, metrics and preview deployments. Spec-driven, with skeleton and questionnaire",
+  "image": "assets/icon.png",
+  "layers": [
+    "backend",
+    "frontend",
+    "api",
+    "data",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "Angular or Next.js",
+    "NestJS",
+    "PostgreSQL",
+    "Docker / Docker Swarm",
+    "Traefik"
+  ],
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)",
+  "reference": "Patterns studied in coollabsio/coolify, Dokploy, CapRover, Kamal, Nixpacks/Railpack, Heroku buildpacks, Traefik and Docker docs (no code copied)"
+}
